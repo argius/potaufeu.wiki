@@ -7,6 +7,12 @@ Potaufeu is a find utility written in Java.
 Potaufeu requires JRE 8 or later.
 
 
+User Guide
+----------
+
+- This page is the substitution of a guide for English.
+- [[ユーザーガイド（日本語）|UserGuide_ja]]
+
 
 To Install
 ----------
