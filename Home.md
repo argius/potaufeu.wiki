@@ -34,7 +34,7 @@ Both of these urls are shortened of `https://raw.githubusercontent.com/argius/po
 To uninstall, remove `~/.potaufeu` and `/usr/local/bin/potf`.
 
 
-You need only to download, see [https://github.com/argius/potaufeu/releases].
+You need only to download, see [https://github.com/argius/potaufeu/releases](https://github.com/argius/potaufeu/releases).
 
 
 
