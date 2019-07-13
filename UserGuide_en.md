@@ -1,0 +1,65 @@
+# Potaufeu user's guide (draft)
+
+## To install and uninstall
+
+See Readme.
+
+## Samples
+
+### file extension
+
+```
+$ ls
+a.java b.txt c.JPG d.TXT e.jpg
+$ potf .txt
+b.txt
+d.TXT
+$ potf .txt,jpg
+b.txt
+c.JPG
+d.TXT
+e.jpg
+$
+```
+
+### time
+
+mtime(last modified)
+
+```
+# between 2019-07-01T00:00:00 and 2019-07-31T23:59:59
+$ potf -t 201907
+$ potf -t 20190701-20190731 
+```
+
+If you filter by ctime(last change), use `--ctime` option.  
+If you filter by atime(last access), use `--atime` option.  
+The argument of both is same as mtime.
+
+### range pattern of time options
+
+The range pattern of time options(`--mtime`,`--ctime`,`--atime`) is following expression:
+```
+<timepattern>
+<timepattern>-<timepattern>
+<timepattern>-
+-<timepattern>
+
+timepattern:
+  yyyy
+  yyyyMM
+  yyyyMMdd
+  yyyyMMddHH
+  yyyyMMddHHmm
+  yyyyMMddHHmmss
+  0d
+  0h
+  0m
+  0s
+
+examples:
+  201907
+  20190628-1d
+  23h-
+  -20190712120000
+```
