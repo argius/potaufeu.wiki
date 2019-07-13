@@ -10,7 +10,9 @@ Potaufeu requires JRE 8 or later.
 User Guide
 ----------
 
-- This page is the substitution of a guide for English.
+This page is the substitution of a guide for English.
+
+- [[User's guide (English)|UserGuide_en]] draft
 - [[ユーザーガイド（日本語）|UserGuide_ja]]
 
 
