@@ -2,7 +2,7 @@
 
 ## To install and uninstall
 
-See Readme.
+See Readme or [[Home]].
 
 ## Samples
 
@@ -44,7 +44,7 @@ $ potf -t 20190701-20190731
 
 If you filter by ctime(last change), use `--ctime` option.  
 If you filter by atime(last access), use `--atime` option.  
-The argument of both is same as mtime.
+Each argument of these options is same as mtime.
 
 ### range pattern of time options
 
