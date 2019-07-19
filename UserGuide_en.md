@@ -19,6 +19,16 @@ b.txt
 c.JPG
 d.TXT
 e.jpg
+$ potf -F --exts
+java
+txt
+JPG
+TXT
+jpg
+$ potf -F --exts | tr '[:upper:]' '[:lower:]' | sort -u
+java
+jpg
+txt
 $
 ```
 
