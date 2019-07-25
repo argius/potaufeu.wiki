@@ -37,9 +37,11 @@ $
 mtime(last modified)
 
 ```
-# between 2019-07-01T00:00:00 and 2019-07-31T23:59:59
+# last modified on July 2019 ( is same as between 2019-07-01T00:00:00 and 2019-07-31T23:59:59 )
 $ potf -t 201907
-$ potf -t 20190701-20190731 
+
+# between 2019-07-01T00:00:00 and 2019-07-31T23:59:59
+$ potf --mtime 20190701-20190731 
 ```
 
 If you filter by ctime(last change), use `--ctime` option.  
