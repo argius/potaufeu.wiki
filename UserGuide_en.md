@@ -73,3 +73,10 @@ examples:
   23h-
   -20190712120000
 ```
+
+### file size
+
+```
+$ potf -s 10M- # larger than or equals 10MB
+$ potf --size 3.5KB-6KB # between 3.5KB and 6KB
+```
